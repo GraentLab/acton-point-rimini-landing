@@ -113,8 +113,6 @@ img{max-width:100%;display:block}
 .info-card.pink{border-color:#f7d3eb;box-shadow:0 0 22px rgba(255,32,184,.4),0 8px 20px rgba(255,32,184,.1)}
 .info-ico{width:38px;height:38px;border-radius:50%;background:var(--lime);display:grid;place-items:center;flex:none}.info-card.pink .info-ico{background:var(--pink);color:#fff}.info-card strong{font-size:14.5px;display:block}.info-card small{font-size:11px;font-weight:600;text-decoration:none}
 
-.hero-cta{margin-top:28px;display:flex;align-items:center;gap:28px}.share-note{font-family:'Caveat',cursive;font-size:27px;line-height:.9;transform:rotate(-5deg);position:relative}.share-note:after{content:"";position:absolute;width:76px;height:34px;border-bottom:3px solid var(--lime);border-radius:50%;right:90%;top:24px;transform:rotate(-12deg)}
-
 .hero-board{margin-top:0;padding:26px 32px 54px;min-height:540px;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;text-align:center;background:radial-gradient(circle at 72% 94%,rgba(110,180,30,.35),transparent 34%),linear-gradient(145deg,#173018 0%,#08100b 47%,#131d11 100%);border-radius:26px;overflow:hidden}
 .hero-board:before{content:"";position:absolute;inset:auto -10% -38% 22%;height:86%;background:radial-gradient(ellipse,rgba(147,212,42,.28),transparent 68%);transform:rotate(-12deg)}
 .ribbon{position:absolute;right:-7px;top:18px;background:var(--pink);font-size:22px;font-weight:900;padding:11px 34px;transform:rotate(6deg);box-shadow:0 6px 20px rgba(0,0,0,.18);z-index:6}
@@ -124,19 +122,9 @@ img{max-width:100%;display:block}
 .services-icons{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;width:100%;margin-top:20px;position:relative;z-index:3}.svc{text-align:center;min-width:0}.svc .circle{width:62px;height:62px;border-radius:50%;margin:0 auto 11px;border:2px solid currentColor;display:grid;place-items:center;box-shadow:0 0 18px currentColor}.svc svg{width:34px;height:34px}.svc strong{display:block;font-size:12.5px;text-transform:uppercase;margin-bottom:7px;line-height:1.05}.svc small{display:block;font-size:10.5px;line-height:1.28;color:#f5f5ed}.svc.luce{color:#ffad00}.svc.gas{color:#16a9f5}.svc.fv{color:#9ce327}.svc.fibra{color:#c64cff}.svc.card{color:#ff9f00}
 .board-script{position:absolute;right:40px;bottom:22px;font-size:25px;line-height:.88;text-align:right;transform:rotate(-5deg);z-index:4}.board-script:after{content:"";display:block;width:130px;border-bottom:4px solid var(--lime);margin:9px 0 0 auto;transform:rotate(-5deg)}
 
-/* contest */
-.contest{padding:42px 44px;display:grid;grid-template-columns:.9fr 1.55fr;gap:42px;align-items:center}
-.contest h2{font-size:36px;text-transform:uppercase;line-height:1}.contest h2 .big{font-size:68px;display:block;color:var(--lime);text-transform:none;text-shadow:0 0 8px rgba(169,231,25,.9),0 0 20px rgba(169,231,25,.6),0 0 40px rgba(169,231,25,.35);animation:neonFlicker 3.6s ease-in-out infinite}
-.date-ribbon{display:inline-block;margin:17px 0 20px;background:var(--pink);padding:9px 20px;transform:skew(-9deg);font-size:16px;font-weight:900;text-transform:uppercase}.contest p{font-size:17px;line-height:1.5;color:#f1f0e8;max-width:580px}.contest .sub-link{display:inline-flex;align-items:center;gap:10px;color:var(--lime);font-weight:800;text-decoration:none;margin-top:22px}.contest-left{position:relative}.contest-left>*{position:relative;z-index:1}.contest-left .btn{margin-top:28px}.contest-script{position:relative;font-size:32px;line-height:.9;text-align:center;margin:0 0 0 auto;transform:rotate(-7deg);display:inline-block;z-index:1}.contest-script:after{content:"";display:block;border-bottom:4px solid var(--pink);width:120px;margin:5px auto 0}
 .card-waves{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-.contest>*,.gifts>*,.contact>*{position:relative;z-index:1}
-.contest .card-waves,.gifts .card-waves,.contact .card-waves{position:absolute;z-index:0}
-.prize-col{position:relative}
-.prize-col>*{position:relative;z-index:1}
-.gift-decor{position:relative;width:clamp(80px,8vw,120px);height:clamp(80px,8vw,120px);pointer-events:none;flex:none;opacity:.85}.gift-decor .gift-box{width:100%;height:100%;filter:drop-shadow(0 0 6px rgba(169,231,25,.9)) drop-shadow(0 0 18px rgba(169,231,25,.55)) drop-shadow(0 0 34px rgba(169,231,25,.3));animation:neonFlicker 4.2s ease-in-out infinite}.gift-decor .confetti{position:absolute;inset:-15px;width:calc(100% + 30px);height:calc(100% + 30px);opacity:.7}
-.contest-bottom-row{display:flex;align-items:flex-end;gap:14px;margin-top:26px}
-.prize-title{font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;margin-bottom:13px}.prizes{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.prize{border:1px solid #595d55;border-radius:15px;padding:14px 12px;background:linear-gradient(145deg,#252923,#121512);min-height:185px}.prize .rank{color:var(--lime);font-size:13px;font-weight:900}.prize-ico{height:58px;display:grid;place-items:center;color:var(--lime)}.prize-ico svg{width:48px;height:48px}.prize h3{font-size:16px;line-height:1.15}.prize p{font-size:12px;color:#fff;margin-top:6px}.friend{margin-top:15px;background:linear-gradient(90deg,#ff34c0,#ff48c8);border:1.5px solid #fff;border-radius:16px;padding:18px 20px;display:flex;gap:17px;align-items:center}.friend .ficon{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;flex:none}.friend p{font-size:13px;line-height:1.45}
-
+.gifts>*,.contact>*{position:relative;z-index:1}
+.gifts .card-waves,.contact .card-waves{position:absolute;z-index:0}
 /* buoni */
 .gifts{display:grid;grid-template-columns:.92fr 1.2fr;gap:28px;align-items:center;padding:34px 44px;background:linear-gradient(105deg,#11150f 0%,#18220f 42%,#90cd25 72%,#bdf22e 100%)}
 .gifts h2{font-size:62px;line-height:.9;margin-bottom:18px}.gifts h2 span{color:var(--lime);text-shadow:0 0 8px rgba(169,231,25,.9),0 0 20px rgba(169,231,25,.6),0 0 40px rgba(169,231,25,.35);animation:neonFlicker 3.6s ease-in-out infinite}.gifts p{font-size:16px;line-height:1.5;color:#fff}.gift-values{display:flex;gap:16px;margin-top:20px}.value-box{border:2px solid var(--lime);border-radius:17px;padding:12px 24px;min-width:220px;background:rgba(0,0,0,.12)}.value-box b{font-size:35px;color:var(--lime)}.value-box span{font-size:14px;display:block}.gifts .btn{margin-top:24px}.gift-note{font-size:10px!important;color:#e0e4d4!important;margin-top:14px!important;max-width:620px}
@@ -163,15 +151,15 @@ footer{margin-top:42px;padding:26px 0 22px;background:#0e110d;color:#fff;border-
 @keyframes bookShake{0%,92%,100%{transform:rotate(0deg)}93%{transform:rotate(-4deg)}94%{transform:rotate(4deg)}95%{transform:rotate(-3deg)}96%{transform:rotate(3deg)}97%{transform:rotate(0deg)}}
 @media(max-width:480px){.book-float{padding:12px 16px;font-size:12px;gap:7px}.book-float .full-label{display:none}.book-float .short-label{display:inline}}
 
-@media(max-width:1100px){.hero{grid-template-columns:1fr;min-height:auto}.hero>div:first-child{max-width:none}.hero-board{margin-top:10px;min-height:560px}.contest,.gifts,.contact{grid-template-columns:1fr}.gift-visual{min-height:330px}.services-icons{gap:14px}.svc .circle{width:58px;height:58px}.svc strong{font-size:12px}.svc small{font-size:10px}}
-@media(max-width:700px){.wrap{width:min(100% - 30px,1500px)}.mini-links{display:none}.page-bg{padding-top:14px}.hero{gap:28px}.hero-title{font-size:54px}.hero-script{font-size:39px}.hero-copy{font-size:16px}.info-card{min-width:100%}.hero-board{margin-top:0;padding:38px 18px 100px;min-height:auto}.board-logo{width:min(360px,72%)}.services-icons{grid-template-columns:repeat(2,1fr)}.svc.card{grid-column:1/-1}.board-script{position:static;right:auto;bottom:auto;text-align:center;margin-top:24px}.board-script:after{margin:9px auto 0}.contest{padding:30px 20px}.contest h2 .big{font-size:54px}.prizes{grid-template-columns:1fr}.gift-decor{width:75px;height:75px;opacity:.65}.gifts{padding:32px 20px}.gifts h2{font-size:48px}.gift-values{flex-direction:column}.value-box{min-width:0}.gift-visual{min-height:420px}.mascot{height:210px;left:0}.giftcard{width:280px;height:150px;right:-5%;top:28px}.gift-brand{font-size:28px}.gift-title{font-size:16px;margin-top:24px}.energy-note{font-size:25px}.contact{padding:32px 20px;gap:26px}.contact h2{font-size:38px}.contact h2 span{font-size:27px}.form{grid-template-columns:1fr}.field.full,.form-actions{grid-column:auto}.form-actions{flex-direction:column;align-items:flex-start}.hero-cta{align-items:flex-start;flex-direction:column}.share-note{margin-left:50px}}
+@media(max-width:1100px){.hero{grid-template-columns:1fr;min-height:auto}.hero>div:first-child{max-width:none}.hero-board{margin-top:10px;min-height:560px}.gifts,.contact{grid-template-columns:1fr}.gift-visual{min-height:330px}.services-icons{gap:14px}.svc .circle{width:58px;height:58px}.svc strong{font-size:12px}.svc small{font-size:10px}}
+@media(max-width:700px){.wrap{width:min(100% - 30px,1500px)}.mini-links{display:none}.page-bg{padding-top:14px}.hero{gap:28px}.hero-title{font-size:54px}.hero-script{font-size:39px}.hero-copy{font-size:16px}.info-card{min-width:100%}.hero-board{margin-top:0;padding:38px 18px 100px;min-height:auto}.board-logo{width:min(360px,72%)}.services-icons{grid-template-columns:repeat(2,1fr)}.svc.card{grid-column:1/-1}.board-script{position:static;right:auto;bottom:auto;text-align:center;margin-top:24px}.board-script:after{margin:9px auto 0}.gifts{padding:32px 20px}.gifts h2{font-size:48px}.gift-values{flex-direction:column}.value-box{min-width:0}.gift-visual{min-height:420px}.mascot{height:210px;left:0}.giftcard{width:280px;height:150px;right:-5%;top:28px}.gift-brand{font-size:28px}.gift-title{font-size:16px;margin-top:24px}.energy-note{font-size:25px}.contact{padding:32px 20px;gap:26px}.contact h2{font-size:38px}.contact h2 span{font-size:27px}.form{grid-template-columns:1fr}.field.full,.form-actions{grid-column:auto}.form-actions{flex-direction:column;align-items:flex-start}}
 </style>
 </head>
 <body>
 <nav class="mini-nav">
   <div class="wrap inner">
     <img src="assets/img/acton-logo-v2.png" alt="Acton Point" class="mini-logo">
-    <div class="mini-links"><a href="#servizi">Servizi</a><a href="#buoni">Buoni regalo</a><a href="#concorso">Concorso</a><a href="#contatti">Contatti</a></div>
+    <div class="mini-links"><a href="#servizi">Servizi</a><a href="#buoni">Buoni regalo</a><a href="#contatti">Contatti</a></div>
     <div class="mini-cta-wrap">
       <svg class="cta-arrow" viewBox="0 0 60 60" aria-hidden="true"><path d="M6 6c9 3 20 12 26 32" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M24 33l8 5 2-10" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <a class="mini-cta" href="#contatti">Prendi appuntamento</a>
@@ -201,7 +189,6 @@ footer{margin-top:42px;padding:26px 0 22px;background:#0e110d;color:#fff;border-
           </div><div><strong>VIALE TRIPOLI 215</strong><small><a href="https://www.google.com/maps/search/?api=1&query=Viale+Tripoli+215%2C+Rimini" target="_blank">Rimini · Vedi mappa</a></small></div></div>
           <div class="info-card pink"><div class="info-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></svg></div><div><strong>SIAMO APERTI</strong><small>Lun–Ven 9–13 / 15–19</small></div></div>
         </div>
-        <div class="hero-cta"><a class="btn btn-dark" href="#concorso">Scopri il concorso <span class="arrow">→</span></a><div class="share-note">Condividere<br>può premiarti!</div></div>
       </div>
 
       <div class="dark-card hero-board">
@@ -237,37 +224,6 @@ footer{margin-top:42px;padding:26px 0 22px;background:#0e110d;color:#fff;border-
         <img class="mascot" src="assets/img/atto-new.png" alt="Atto, mascotte Acton">
         <div class="giftcard"><div class="gift-ribbon">FINO A 100 €</div><svg class="gift-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3"><path d="M7 18h34v24H7zM24 18v24M5 12h38v8H5z"/><path d="M24 12c-8 0-12-3-12-7 0-3 2-4 5-4 5 0 7 7 7 11Zm0 0c8 0 12-3 12-7 0-3-2-4-5-4-5 0-7 7-7 11Z"/></svg><div class="gift-brand"><span>Λ</span>CTON</div><div class="gift-title">BUONO REGALO</div></div>
         <div class="energy-note script">Più energia<br>alle tue scelte!</div>
-      </div>
-    </section>
-
-    <section class="section dark-card contest" id="concorso">
-      <svg class="card-waves" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M-50 480 C200 380 320 520 560 420 C740 340 860 380 1050 300" stroke="#a9e719" stroke-width="2" fill="none" opacity=".22"/>
-        <path d="M-50 520 C220 440 340 560 600 460 C780 390 900 420 1050 360" stroke="#c7f531" stroke-width="6" fill="none" opacity=".1"/>
-        <path d="M-50 70 C180 30 260 130 480 80 C630 45 720 80 900 30" stroke="#a9e719" stroke-width="2" fill="none" opacity=".15"/>
-      </svg>
-      <div class="contest-left">
-        <h2>IL GRANDE <span class="big">Concorso</span></h2>
-        <div class="date-ribbon">Dal 19 settembre al 19 ottobre 2026</div>
-        <p>Vieni a trovarci all'Acton Point di Rimini e partecipa all'estrazione: in palio tre fantastici premi, in aggiunta ai buoni regalo già garantiti su ogni contratto.</p>
-        <a class="sub-link" href="#buoni">Scopri anche i buoni regalo →</a><br>
-        <a class="btn btn-lime" href="/concorso">Scopri tutti i dettagli del concorso <span class="arrow">→</span></a>
-        <div class="contest-bottom-row">
-          <div class="gift-decor" aria-hidden="true">
-            <svg class="gift-box" viewBox="0 0 120 120"><path d="M18 46h84v54H18zM60 46v54M12 30h96v20H12z" fill="none" stroke="#a9e719" stroke-width="4" stroke-linejoin="round"/><path d="M60 30c-18 0-28-7-28-16 0-7 5-9 12-9 12 0 16 16 16 25zm0 0c18 0 28-7 28-16 0-7-5-9-12-9-12 0-16 16-16 25z" fill="none" stroke="#a9e719" stroke-width="4" stroke-linejoin="round"/></svg>
-            <svg class="confetti" viewBox="0 0 160 160"><path d="M14 18C44 8 34 58 74 38" stroke="#c7f531" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M140 12C118 40 152 46 132 82" stroke="#a9e719" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M120 118c-10 14 16 12 8 30" stroke="#c7f531" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
-          </div>
-          <div class="contest-script script">Condividere<br>può premiarti!</div>
-        </div>
-      </div>
-      <div class="prize-col">
-        <div class="prize-title">Puoi vincere</div>
-        <div class="prizes">
-          <article class="prize"><div class="rank">1° PREMIO</div><div class="prize-ico"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3"><circle cx="32" cy="20" r="9"/><path d="M32 3v7M13 8l5 5M51 8l-5 5M7 25h8M49 25h8M7 43c7 5 15 5 25 0 10 5 18 5 25 0M7 52c7 5 15 5 25 0 10 5 18 5 25 0"/></svg></div><h3>Soggiorno per 2</h3><p>Un weekend di relax in un Resort di lusso selezionato da Forini tra le colline umbre.</p></article>
-          <article class="prize"><div class="rank">2° PREMIO</div><div class="prize-ico"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3"><path d="M8 45h48M15 45c0-14 8-25 17-25s17 11 17 25M32 20v-7M27 13h10M11 52h42"/></svg></div><h3>Cena stellata per 2</h3><p>Un buono da 300€ per il Ristorante Da Lucio di Rimini.</p></article>
-          <article class="prize"><div class="rank">3° PREMIO</div><div class="prize-ico"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3"><path d="M15 43V15h13v28M28 21h13v22M41 28h8v15M6 43c7 5 15 5 25 0 10 5 18 5 27 0M6 52c7 5 15 5 25 0 10 5 18 5 27 0"/></svg></div><h3>10 ingressi<br>Stadio del Nuoto di Riccione</h3><p>Divertimento assicurato<br>in famiglia.</p></article>
-        </div>
-        <div class="friend"><div class="ficon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a6 6 0 0 1 12 0v2M16 3a4 4 0 0 1 0 8M18 15a6 6 0 0 1 4 6"/></svg></div><p><b>Tagliandini "porta un amico".</b> Per ogni contratto ricevi 5 tagliandini: ogni amico che arriva con il tuo tagliandino ti dà una possibilità in più di vincere.</p></div>
       </div>
     </section>
 
