@@ -11,6 +11,8 @@ jobs:
     env:
       FTP_DIR_DHUNE: ${{ secrets.FTP_DIR_DHUNE }}
       FTP_DIR_RIMINICALCIO: ${{ secrets.FTP_DIR_RIMINICALCIO }}
+      FTP_DIR_VIRTUSBASTIA: ${{ secrets.FTP_DIR_VIRTUSBASTIA }}
+      FTP_DIR_VOLLEYACADEMY: ${{ secrets.FTP_DIR_VOLLEYACADEMY }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -49,6 +51,8 @@ jobs:
             tools/**
             dhune/**
             riminicalcio/**
+            virtusbastia/**
+            volleyacademy/**
 
       - name: Build DHUNE subdomain bundle
         if: ${{ env.FTP_DIR_DHUNE != '' }}
@@ -87,3 +91,25 @@ jobs:
           server-dir: ${{ secrets.FTP_DIR_RIMINICALCIO }}
           local-dir: ./build-riminicalcio/
           state-name: "ftp-deploy-state-riminicalcio.json"
+
+      - name: Deploy Virtus Bastia subdomain via FTP
+        if: ${{ env.FTP_DIR_VIRTUSBASTIA != '' }}
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          server-dir: ${{ secrets.FTP_DIR_VIRTUSBASTIA }}
+          local-dir: ./virtusbastia/
+          state-name: "ftp-deploy-state-virtusbastia.json"
+
+      - name: Deploy Volley Academy subdomain via FTP
+        if: ${{ env.FTP_DIR_VOLLEYACADEMY != '' }}
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          server-dir: ${{ secrets.FTP_DIR_VOLLEYACADEMY }}
+          local-dir: ./volleyacademy/
+          state-name: "ftp-deploy-state-volleyacademy.json"
