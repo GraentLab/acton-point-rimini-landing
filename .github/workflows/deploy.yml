@@ -92,6 +92,14 @@ jobs:
           local-dir: ./build-riminicalcio/
           state-name: "ftp-deploy-state-riminicalcio.json"
 
+      - name: Build Virtus Bastia subdomain bundle
+        if: ${{ env.FTP_DIR_VIRTUSBASTIA != '' }}
+        run: |
+          mkdir build-virtusbastia
+          cp -r virtusbastia/. build-virtusbastia/
+          cp -r lib build-virtusbastia/lib
+          cp smtp-config.php build-virtusbastia/smtp-config.php
+
       - name: Deploy Virtus Bastia subdomain via FTP
         if: ${{ env.FTP_DIR_VIRTUSBASTIA != '' }}
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
@@ -100,8 +108,16 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           server-dir: ${{ secrets.FTP_DIR_VIRTUSBASTIA }}
-          local-dir: ./virtusbastia/
+          local-dir: ./build-virtusbastia/
           state-name: "ftp-deploy-state-virtusbastia.json"
+
+      - name: Build Volley Academy subdomain bundle
+        if: ${{ env.FTP_DIR_VOLLEYACADEMY != '' }}
+        run: |
+          mkdir build-volleyacademy
+          cp -r volleyacademy/. build-volleyacademy/
+          cp -r lib build-volleyacademy/lib
+          cp smtp-config.php build-volleyacademy/smtp-config.php
 
       - name: Deploy Volley Academy subdomain via FTP
         if: ${{ env.FTP_DIR_VOLLEYACADEMY != '' }}
@@ -111,5 +127,5 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           server-dir: ${{ secrets.FTP_DIR_VOLLEYACADEMY }}
-          local-dir: ./volleyacademy/
+          local-dir: ./build-volleyacademy/
           state-name: "ftp-deploy-state-volleyacademy.json"
